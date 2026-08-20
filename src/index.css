@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-pink: #FFD1DC;
+  --color-brand-rose: #F4C2C2;
+  --color-brand-cream: #FFFDD0;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-cream text-gray-800 antialiased;
+  }
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(5deg); }
+}
